@@ -1,24 +1,35 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 <head>
-  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula 11/08 - HTML + CSS</title>
-      <link rel="stylesheet" href="styles/aula1108style.css">
+    <title>mini pagina</title>
+    <link rel="stylesheet" href="styles/aula1108style.css">
 </head>
 <body>
-    <header id="cabeçalho">
-        <h1 class="tittle">cabeçalho</h1>
+
+    
+    <header id="topo">
+        <h1 class="titulo">Talisson</h1>
     </header>
-    <main id="corpo">
-        <section class="sobre">
-        <p>Sobre mim
-    </section>
-    <section class="experiencias"><p>Experiências</p></section>
-</main>
-<footer id="rodape">
-    <p>desenvolvido por eu mermo</p>
-</footer>
+    <main id="conteudo">
+        <section id="sobre" class="caixa">
+            <p>Meu nome é Talisson, tenho interesse em tecnologia e gosto de front-end</p>
+
+        </section>
+        <section id="contato" class="caixa">
+            <form>
+                <label for="nome">nome</label>
+                <input type="text" id="nome" name="nome">
+                <label for="Email">Email</label>
+                <input type="email" id="email" name="email">
+                <button type="submit">Enviar</button>
+            </form>
+
+        </section>
+    </main>
+    <footer id="rodape">
+        <p>Feito por Talisson</p>
+    </footer>
 </body>
 </html>
